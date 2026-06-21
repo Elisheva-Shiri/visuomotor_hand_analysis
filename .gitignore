@@ -1,0 +1,45 @@
+# Local OMC/OMX agent runtime state
+.omc/
+.omx/
+
+# Images
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[gG][iI][fF]
+*.[bB][mM][pP]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[wW][eE][bB][pP]
+*.[hH][eE][iI][cC]
+*.[hH][eE][iI][fF]
+*.[iI][cC][oO]
+*.[sS][vV][gG]
+
+# Keep one example analysis image in the repository
+!analisys/Trajectories/outputs/subject_19/experiment_20260617_133520/trial_001_20260617_133545_551/first_frame_shape_outlines.png
+!analisys/Trajectories/outputs/subject_19/experiment_20260617_133520/trial_001_20260617_133545_551/trajectory_with_black_boxes_and_shapes.png
+
+# Recordings / videos
+videos/
+record/
+records/
+recordings/
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[aA][vV][iI]
+*.[mM][kK][vV]
+*.[wW][mM][vV]
+*.[mM]4[vV]
+*.[wW][eE][bB][mM]
+
+# Tabular data exports
+*.[cC][sS][vV]
+*.[xX][lL][sS][xX]
+
+# Archives
+*.[zZ][iI][pP]
+
+# Python caches
+__pycache__/
+*.[pP][yY][cC]
